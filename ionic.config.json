@@ -1,0 +1,7 @@
+{
+  "name": "myAds",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
